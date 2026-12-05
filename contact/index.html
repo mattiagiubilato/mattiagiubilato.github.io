@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+  <meta name="description" content="Get in touch with Mattia Giubilato to exchange ideas and start a conversation.">
+  <link rel="canonical" href="https://mattiagiubilato.com/contact/">
+  <title>Contact — Mattia Giubilato</title>
+  <style>
+    body { max-width: 650px; margin: 40px auto; font-family: Georgia, serif; line-height: 1.6; color: #111; }
+    h1 { font-size: 3rem; margin-bottom: 40px; }
+    h1 a { color: #000; text-decoration: none; }
+    h2 { font-size: 2rem; font-weight: 600; margin: 40px 0 0; }
+    p { margin-bottom: 1.4em; }
+    a { color: #4a90e2; text-decoration: underline; overflow-wrap: anywhere; }
+    form { margin-top: 30px; }
+    .field { margin-bottom: 18px; }
+    label { display: block; margin-bottom: 5px; }
+    .optional { color: #666; font-size: .9em; }
+    input, textarea, button { font: inherit; }
+    input, textarea { box-sizing: border-box; width: 100%; padding: 9px 11px; border: 1px solid #999; border-radius: 3px; background: #fff; color: #111; }
+    textarea { min-height: 180px; resize: vertical; }
+    input:focus, textarea:focus, button:focus-visible, a:focus-visible { outline: 2px solid #235ea2; outline-offset: 3px; }
+    .location { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    button { background: #111; color: #fff; border: 1px solid #111; border-radius: 3px; padding: 9px 20px; cursor: pointer; }
+    button:hover { background: #333; }
+    .privacy { font-size: .88rem; color: #555; }
+    .privacy a { color: #235ea2; }
+    .honeypot { display: none; }
+    @media (max-width: 690px) { body { margin: 20px; font-size: 1.05rem; } h1 { font-size: 2.2rem; margin-bottom: 24px; } h2 { font-size: 1.6rem; } }
+    @media (max-width: 480px) { .location { grid-template-columns: 1fr; gap: 0; } }
+  </style>
+</head>
+<body>
+  <header><h1><a href="/">Mattia Giubilato</a></h1></header>
+  <main>
+    <h2>Contact me</h2>
+    <p>One of the main reasons I share my thoughts, systems and experiences is to exchange ideas and meet like-minded people.</p>
+    <p>If something I've shared resonates with you, you're working on something interesting, or you simply think we'd get along, I'd love to hear from you.</p>
+    <p>I personally read my emails.</p>
+    <form action="https://formsubmit.co/giubilatomattia@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Personal correspondence — website">
+      <input type="hidden" name="_next" value="https://mattiagiubilato.com/contact/thanks/">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="field">
+        <label for="name">Your full name</label>
+        <input id="name" name="name" type="text" autocomplete="name" maxlength="160" required>
+      </div>
+      <div class="field">
+        <label for="email">Your email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+      </div>
+      <div class="location">
+        <div class="field">
+          <label for="country">Country <span class="optional">(optional)</span></label>
+          <input id="country" name="country" type="text" autocomplete="country-name" maxlength="100">
+        </div>
+        <div class="field">
+          <label for="city">Nearest city <span class="optional">(optional)</span></label>
+          <input id="city" name="city" type="text" autocomplete="address-level2" maxlength="120">
+        </div>
+      </div>
+      <div class="field">
+        <label for="message">What's on your mind?</label>
+        <textarea id="message" name="message" rows="8" maxlength="15000" required></textarea>
+      </div>
+      <p class="privacy">I use your details to read and respond to your message, not to subscribe you to a mailing list. Submissions are processed by <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a> and delivered to my Gmail inbox. Please avoid sharing sensitive personal information.</p>
+      <button type="submit">Send email</button>
+    </form>
+    <p>Prefer to email me directly? <a href="mailto:giubilatomattia@gmail.com">giubilatomattia@gmail.com</a></p>
+  </main>
+</body>
+</html>
